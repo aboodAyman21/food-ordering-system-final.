@@ -1,0 +1,9 @@
+POST http://localhost:8080/orders
+Content-Type: application/json
+
+{
+  "userId": "U1",
+  "productId": "P1",
+  "quantity": 2,
+  "amount": 50
+}
